@@ -20,3 +20,11 @@ done
 ```
 
 Codex developed and checked the proof. Original contributions are licensed under CC BY 4.0. [Contribution license](https://creativecommons.org/licenses/by/4.0/)
+
+## Graphs within a bounded distance of a path
+
+`YuWeightedBurning.burn_path_neighborhood` gives a sufficient condition for any graph with vertex delays at most `W`. Suppose a path has `m ≤ capacity W k` vertices and every vertex is within `d` edges of that path, except for at most `W*d` listed vertices. There is a legal calendar that finishes by round `k + W*d`. The first `k` rounds cover the path. Propagation over the short walks finishes within the reserved rounds, which also supply a direct ignition for each exception. Calendar legalization handles sources that were already active.
+
+`YuWeightedBurning.burn_path_neighborhood_of_remainder` uses the closed-form path criterion above. For example, at `W = 2` and `d = 1`, a path with at most 18 vertices can be covered in six rounds. The theorem gives an eight-round deadline for a graph that is within one edge of that path except for at most two vertices. For 25 through 32 vertices, this equals Yu’s proposed deadline. [Yu, Question 5.2](https://arxiv.org/pdf/2612.24508v1#page=10)
+
+Add `PathNeighborhood` after `PathCapacity` in the replay loop above.

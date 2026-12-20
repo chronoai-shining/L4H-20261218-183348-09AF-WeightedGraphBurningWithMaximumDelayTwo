@@ -1,0 +1,11 @@
+order=27 processed=20000000
+order=27 processed=40000000
+order=27 processed=60000000
+order=27 processed=80000000
+order=27 processed=100000000
+order=27 processed=120000000
+order=27 delay=2 deadline=8 processed=127396100 counterexamples=0
+
+real	32m16.319s
+user	32m26.910s
+sys	0m2.298s
